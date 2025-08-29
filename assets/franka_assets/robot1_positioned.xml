@@ -1,0 +1,22 @@
+<!-- Robot 1 positioned at -1,0,0 -->
+<mujocoinclude>
+  <worldbody>
+    <body name="robot1_base" pos="-1 0 0">
+      <body name="panda1_link0" childclass="panda">
+        <geom class="panda_viz" mesh="link0_viz"/>
+        <geom class="panda_col" mesh="link0_col" mass="2.91242"/>
+        <body name="panda1_link1" pos="0 0 0.333">
+          <joint name="robot1:panda1_joint1" range="-2.8973 2.8973" class="panda_arm"/>
+          <geom class="panda_viz" mesh="link1_viz"/>
+          <geom class="panda_col" mesh="link1_col" mass="2.7063"/>
+          <body name="panda1_link2" pos="0 0 0" quat="0.707107 -0.707107 0 0">
+            <joint name="robot1:panda1_joint2" range="-1.7628 1.7628" class="panda_arm"/>
+            <geom class="panda_viz" mesh="link2_viz"/>
+            <geom class="panda_col" mesh="link2_col" mass="2.73046"/>
+            <!-- Continue with remaining links... -->
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujocoinclude>

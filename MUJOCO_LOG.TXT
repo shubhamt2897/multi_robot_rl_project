@@ -1,0 +1,36 @@
+Sat Aug  2 12:17:55 2025
+ERROR: could not create window
+
+Sat Aug  2 12:18:07 2025
+ERROR: could not create window
+
+Sat Aug  2 12:22:36 2025
+ERROR: could not create window
+
+Sat Aug  2 12:26:14 2025
+ERROR: could not create window
+
+Sat Aug  2 12:31:40 2025
+ERROR: could not create window
+
+Sat Aug  2 12:33:56 2025
+ERROR: could not create window
+
+Sat Aug  2 12:38:32 2025
+ERROR: could not create window
+
+Sat Aug  2 14:23:14 2025
+ERROR: could not create window
+
+Sat Aug  2 14:23:37 2025
+ERROR: could not create window
+
+Sat Aug  2 16:56:50 2025
+ERROR: could not create window
+
+Sat Aug  2 19:11:29 2025
+ERROR: could not create window
+
+Sat Aug  2 19:15:24 2025
+ERROR: could not create window
+

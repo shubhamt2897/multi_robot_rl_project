@@ -1,0 +1,48 @@
+<mujoco model="Two Panda Sequential Pick and Place">
+
+  <compiler angle="radian" autolimits="true"/>
+
+  <option timestep="0.002" integrator="RK4"/>
+
+  <visual>
+    <headlight ambient="0.3 0.3 0.3" diffuse="0.6 0.6 0.6" specular="0.1 0.1 0.1"/>
+    <map znear="0.01"/>
+    <quality shadowsize="4096"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072"/>
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3" markrgb="0.8 0.8 0.8" width="300" height="300"/>
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2"/>
+    <material name="platform_mat" rgba="0.5 0.5 0.5 1"/>
+    <material name="table_mat" rgba="0.8 0.7 0.5 1"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0 0 2" dir="0 0 -1" diffuse="0.8 0.8 0.8" specular="0.2 0.2 0.2" castshadow="true"/>
+    <geom name="floor" size="1.5 1.5 0.05" type="plane" material="groundplane" condim="3"/>
+    
+    <body name="platform1" pos="0.4 -0.5 0.2">
+      <geom name="platform1_geom" type="box" size="0.2 0.2 0.2" material="platform_mat"/>
+    </body>
+    <body name="platform2" pos="-0.4 0.5 0.2">
+      <geom name="platform2_geom" type="box" size="0.2 0.2 0.2" material="platform_mat"/>
+    </body>
+    <body name="table" pos="0 0 0.2">
+      <geom name="table_geom" type="box" size="0.4 0.3 0.2" material="table_mat"/>
+    </body>
+    <body name="object_to_move" pos="0.4 -0.5 0.425">
+      <joint name="object_joint" type="free" damping="0.01"/>
+      <geom name="object_geom" type="box" size="0.02 0.02 0.02" rgba="0.9 0.1 0.1 1" mass="0.2"/>
+    </body>
+
+    <body name="robot0" pos="0.4 -0.5 0.4">
+      <include file="assets/franka_emika_panda/panda.xml"/>
+    </body>
+
+    <body name="robot1" pos="-0.4 0.5 0.4" euler="0 0 3.14159">
+      <include file="assets/franka_emika_panda_2/panda.xml"/>
+    </body>
+
+  </worldbody>
+</mujoco>
